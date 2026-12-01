@@ -1,197 +1,173 @@
- <div align="center">
-
-# UTSAV SHARMA
-
-### Software Developer in Progress · Development · Problem Solving
-
-I build practical projects, explore new technologies, and turn ideas into working software.
-
-<br/>
-
-<a href="https://utsavshhh.netlify.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://github.com/utsavsh-0">
-  <img src="https://img.shields.io/badge/GITHUB-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/utsav-sharma-43b620382/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=utsavsh-0&label=PROFILE%20VIEWS&color=0D9488&style=flat-square" alt="Profile views" />
-
-</div>
-
----
-
-## ABOUT ME
-
-I'm a B.Tech student interested in software engineering, mobile applications, and problem solving.
-
-- Building applications and learning through hands-on projects.
-- Exploring **Flutter and Dart** for mobile development.
-- Practicing **Data Structures and Algorithms in C++**.
-- Interested in backend development, APIs, and computer vision.
-- Portfolio: [utsavshhh.netlify.app](https://utsavshhh.netlify.app/)
-- Contact: [u1823452@gmail.com](mailto:u1823452@gmail.com)
-
----
-
-## 📊 GitHub Analytics
-
 <div align="center">
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api?username=utsavsh-0&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github&card_width=700" alt="GitHub Statistics" />
+<img width="100%" src="banner.png" alt="Utsav Sharma" />
 
-<br/><br/>
+<h2>Hi 👋, I'm Utsav</h2>
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utsavsh-0&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=700" alt="Most Used Languages" />
+<b>Software Developer in Progress · Flutter · Problem Solving</b>
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=F5C451&center=true&vCenter=true&width=420&height=36&lines=%3E+Build.+Learn.+Improve.;%3E+Turning+ideas+into+software_" alt="Typing line" />
 
-<img width="85%" src="https://streak-stats.demolab.com?user=utsavsh-0&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-
-</div>
-
-*Statistics are based on publicly available GitHub activity. Language distribution reflects code detected in repositories, not necessarily proficiency. External statistics may occasionally be unavailable.*
-
----
-
-## CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<a href="https://github.com/utsavsh-0">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=utsavsh-0&bg_color=1a1b27&color=70a5fd&line=8957e5&point=38bdae&area=true&hide_border=true" alt="Contribution activity graph" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=utsavsh-0&label=PROFILE%20VIEWS&color=f5c451&labelColor=1c160d&style=for-the-badge" alt="Profile views" />
 
 </div>
 
 ---
 
-## FEATURED PROJECTS
+<h3 align="center">🚀 About Me</h3>
 
 <table>
 <tr>
-<td width="100%">
+<td width="62%" valign="middle">
 
-### 01 / Expense Tracker
+I'm a B.Tech student who likes turning ideas into working software. I build mobile apps with **Flutter and Dart**, practice **Data Structures and Algorithms in C++**, and explore backend development, APIs and computer vision.
 
-A mobile application project focused on recording expenses and managing daily spending.
+My days go roughly like this: pick a problem → build a first version → break it → fix it → repeat until it works well.
 
-**Technology stack**
+Right now I'm learning in public, shipping small projects, and looking for internships and people to build with.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-[**View source code →**](https://github.com/UtsavSh-0/Expense_Tracker)
+**📫 Reach me:** [u1823452@gmail.com](mailto:u1823452@gmail.com)
+**🌐 Portfolio:** [utsavshhh.netlify.app](https://utsavshhh.netlify.app/)
 
 </td>
-</tr>
-<tr>
-<td width="100%">
+<td width="38%" align="center" valign="middle">
 
-### 02 / Computer-Vision-Based Harassment Detection System
-
-A computer vision project designed to analyze CCTV footage and identify potentially unsafe activities using visual recognition and threat analysis techniques.
-
-**Technology stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-
-[**View source code →**](https://github.com/UtsavSh-0/COMPUTER-VISION-BASED-HARASSMENT-DETECTION-SYSTEM)
-
-</td>
-</tr>
-<tr>
-<td width="100%">
-
-### 03 / Soil2Action
-
-An AI-assisted soil health project intended to translate Soil Health Card information into practical farming recommendations.
-
-**Technology stack**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-*Repository link to be added when publicly available.*
+<img src="about.png" width="100%" alt="About" />
 
 </td>
 </tr>
 </table>
 
+---
+
+<h3 align="center">🤝 Connect</h3>
+
 <div align="center">
 
-<a href="https://github.com/utsavsh-0?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects" />
-</a>
+<a href="https://www.linkedin.com/in/utsav-sharma-43b620382/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/utsavsh-0"><img src="https://img.shields.io/badge/GITHUB-1c160d?style=for-the-badge&logo=github&logoColor=f5c451" alt="GitHub" /></a>
+<a href="https://utsavshhh.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-f5c451?style=for-the-badge&logo=googlechrome&logoColor=1c160d" alt="Portfolio" /></a>
+<a href="mailto:u1823452@gmail.com"><img src="https://img.shields.io/badge/GMAIL-1c160d?style=for-the-badge&logo=gmail&logoColor=f5c451" alt="Gmail" /></a>
 
 </div>
 
 ---
 
-## TECHNOLOGIES & TOOLS
+<h3 align="center">💻 Tech Stack</h3>
 
 <div align="center">
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,dart,js,ts,flutter,android,html,css,react&perline=12" alt="Languages and frontend" />
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,dart,js,ts" alt="Programming languages" />
+<br/>
 
-**Mobile & Frontend**
-
-<img src="https://skillicons.dev/icons?i=flutter,android,html,css,react" alt="Mobile and frontend technologies" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" alt="Backend and databases" />
-
-**Development Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Development tools" />
-
-</div>
-
----
-
-## GITHUB TROPHIES
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=utsavsh-0&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub trophies" />
-
-</div>
-
----
-
-## LET'S CONNECT
-
-<div align="center">
-
-<a href="https://github.com/utsavsh-0">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/utsav-sharma-43b620382/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://utsavshhh.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:u1823452@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,tensorflow,git,github,postman,vscode&perline=12" alt="Backend, data and tools" />
 
 <br/><br/>
 
-*Thanks for visiting. Feel free to explore my work and follow my journey.*
-
-**BUILD · LEARN · IMPROVE**
+<img src="https://img.shields.io/badge/OPENCV-1c160d?style=for-the-badge&logo=opencv&logoColor=f5c451" alt="OpenCV" />
+<img src="https://img.shields.io/badge/MEDIAPIPE-1c160d?style=for-the-badge&logo=google&logoColor=f5c451" alt="MediaPipe" />
+<img src="https://img.shields.io/badge/ANDROID%20STUDIO-1c160d?style=for-the-badge&logo=androidstudio&logoColor=f5c451" alt="Android Studio" />
 
 </div>
+
+---
+
+<h3 align="center">🛠️ Featured Projects</h3>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Expense Tracker**
+
+A mobile app for recording expenses and managing daily spending.
+
+![Flutter](https://img.shields.io/badge/Flutter-1c160d?style=flat-square&logo=flutter&logoColor=f5c451)
+![Dart](https://img.shields.io/badge/Dart-1c160d?style=flat-square&logo=dart&logoColor=f5c451)
+
+[View source →](https://github.com/UtsavSh-0/Expense_Tracker)
+
+</td>
+<td width="34%" valign="top">
+
+**Harassment Detection System**
+
+Computer-vision system that analyzes CCTV footage to flag potentially unsafe activity.
+
+![Python](https://img.shields.io/badge/Python-1c160d?style=flat-square&logo=python&logoColor=f5c451)
+![OpenCV](https://img.shields.io/badge/OpenCV-1c160d?style=flat-square&logo=opencv&logoColor=f5c451)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-1c160d?style=flat-square&logo=google&logoColor=f5c451)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-1c160d?style=flat-square&logo=tensorflow&logoColor=f5c451)
+
+[View source →](https://github.com/UtsavSh-0/COMPUTER-VISION-BASED-HARASSMENT-DETECTION-SYSTEM)
+
+</td>
+<td width="33%" valign="top">
+
+**Soil2Action**
+
+AI-assisted project that turns Soil Health Card data into practical farming recommendations.
+
+![Flutter](https://img.shields.io/badge/Flutter-1c160d?style=flat-square&logo=flutter&logoColor=f5c451)
+![Python](https://img.shields.io/badge/Python-1c160d?style=flat-square&logo=python&logoColor=f5c451)
+![FastAPI](https://img.shields.io/badge/FastAPI-1c160d?style=flat-square&logo=fastapi&logoColor=f5c451)
+
+<sub>Repository coming soon</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+<h3 align="center">📊 GitHub Stats</h3>
+
+<div align="center">
+
+<img height="170" src="https://streak-stats.demolab.com?user=utsavsh-0&hide_border=false&border=2a2114&background=14100a&ring=f5c451&fire=e8a317&currStreakNum=fff4dc&sideNums=fff4dc&currStreakLabel=f5c451&sideLabels=f1e6cf&dates=a8967a" alt="GitHub streak" />
+
+<br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=utsavsh-0&show_icons=true&include_all_commits=true&border_color=2a2114&bg_color=14100a&title_color=f5c451&text_color=f1e6cf&icon_color=e8a317&ring_color=f5c451" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utsavsh-0&layout=compact&langs_count=6&border_color=2a2114&bg_color=14100a&title_color=f5c451&text_color=f1e6cf" alt="Top languages" />
+
+</div>
+
+---
+
+<h3 align="center">📈 Activity Graph</h3>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=utsavsh-0&bg_color=14100a&color=f5c451&line=e8a317&point=fff4dc&area=true&area_color=e8a317&hide_border=true" alt="Activity graph" />
+
+</div>
+
+---
+
+<h3 align="center">🐍 Commit Activity</h3>
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/utsavsh-0/utsavsh-0/output/github-snake-dark.svg" alt="Contribution snake" />
+
+</div>
+
+---
+
+<h3 align="center">💭 Philosophy</h3>
+
+<div align="center">
+
+<i>"Build something small. Learn from it. Make it better."</i>
+
+<sub>— Utsav</sub>
+
+<br/><br/>
+
+<sub>Stats are based on public GitHub activity and may occasionally be unavailable.</sub>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14100a,100:f5c451&height=100&section=footer" alt="" />
