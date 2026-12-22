@@ -27,7 +27,7 @@ My days go roughly like this: pick a problem → build a first version → break
 Right now I'm learning in public, shipping small projects, and looking for internships and people to build with.
 
 **📫 Reach me:** [u1823452@gmail.com](mailto:u1823452@gmail.com)
-**🌐 Portfolio:** [utsavshhh.netlify.app](https://utsavshhh.netlify.app/)
+**🌐 Portfolio:** [utsavshhh.netlify.app](https://utsavsh.tech/)
 
 </td>
 <td width="38%" align="center" valign="middle">
@@ -46,7 +46,7 @@ Right now I'm learning in public, shipping small projects, and looking for inter
 
 <a href="https://www.linkedin.com/in/utsav-sharma-43b620382/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/utsavsh-0"><img src="https://img.shields.io/badge/GITHUB-1c160d?style=for-the-badge&logo=github&logoColor=f5c451" alt="GitHub" /></a>
-<a href="https://utsavshhh.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-f5c451?style=for-the-badge&logo=googlechrome&logoColor=1c160d" alt="Portfolio" /></a>
+<a href="https://utsavsh.tech/"><img src="https://img.shields.io/badge/PORTFOLIO-f5c451?style=for-the-badge&logo=googlechrome&logoColor=1c160d" alt="Portfolio" /></a>
 <a href="mailto:u1823452@gmail.com"><img src="https://img.shields.io/badge/GMAIL-1c160d?style=for-the-badge&logo=gmail&logoColor=f5c451" alt="Gmail" /></a>
 
 </div>
